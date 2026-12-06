@@ -1,9 +1,7 @@
 
 # VSCI Laboratory CRAG: Architecture of Transactional Technorealism
 
-# VSCI Laboratory CRAG
-
-Independent research repository and digital garden by **Vivien Yor** (*Independent Strategic Expert • Systems Analyst • Author* | ORCID: [0009-0009-7030-8151](https://orcid.org)).
+Independent research repository and digital garden by **Vivien Yor** (*Independent Strategic Expert • Systems Analyst • Author* | ORCID: [0009-0009-7030-8151](https://orcid.org/0009-0009-7030-8151)).
 
 ---
 ## 📝 Published Analyses & Chronological Papers
