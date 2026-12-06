@@ -1,27 +1,9 @@
-# VSCI Laboratory CRAG: Exploring the Architecture of Techno-Realism
 
-Welcome to the independent digital garden and research repository led by **Vivien Yor** (ORCID: [0009-0009-7030-8151](https://orcid.org)) — **CRAG: Centre for Research & Analysis of Geopolitics**.
+# VSCI Laboratory CRAG: Architecture of Transactional Technorealism
 
-This platform serves as a sovereign intellectual outpost dedicated to the structural analysis of global civilizational fluctuations, the fragmentation of the Westphalian system, and the physical underpinnings of digital power.
+# VSCI Laboratory CRAG
 
----
-
-## ⚖️ The Core Paradigm: Pragmatic Techno-Realism
-
-Modern political economy and strategic studies are deeply corrupted by the illusion of "virtual abstraction." Concepts like "the cloud," "metaverse," and "frictionless borderless connectivity" disguise a much harsher reality. 
-
-> **Digital power is profoundly material, physical, and geomorphological.**
-
-The VSCI Laboratory operates on three non-negotiable principles:
-
-!!! info "💾 Physical Determinism"
-    Cyber-sovereignty is anchored to the ocean floor (subsea fiber-optic cables), pre-determined maritime choke points, rare-earth supply chains, and specialized deep-sea or cryogenic hardware.
-
-!!! abstract "⚙️ Algorithmic Enclosure"
-    Trans-national digital platforms (Big Tech) have assumed the roles of historical feudal lords, demanding data-rent, imposing private corporate justice, and systematically eroding state monopolies on identity and information.
-
-!!! danger "🔮 The Cyber-Baroque Condition"
-    The contemporary information landscape operates as a neo-baroque theater where geopolitical hysteria and calculated panic are weaponized to sustain the dominance of the digital aristocracy.
+Independent research repository and digital garden by **Vivien Yor** (*Independent Strategic Expert • Systems Analyst • Author* | ORCID: [0009-0009-7030-8151](https://orcid.org)).
 
 ---
 ## 📝 Published Analyses & Chronological Papers
@@ -149,20 +131,6 @@ function filterLang(lang, btn) {
 document.addEventListener("DOMContentLoaded", loadChronicleAutomatically);
 </script>
 
-
----
-
-## 📚 Project Septology: The 7-Volume Framework (2026–2027)
-
-This repository functions as the public launchpad for a comprehensive, multi-lingual seven-volume monograph designed to reframe global digital governance metrics prior to forthcoming doctoral proceedings at the London School of Economics (LSE).
-
-1. **Foundations of Techno-Realism** (Published | Language: EN) — *Laying out the VSCI Index methodologies.*
-2. **The Age of Cyber-Baroque** (Published | Language: FR) — *Deconstructing cognitive weaponization and algorithmic excess.*
-3. **Post-Westphalian Sovereignty** (Published | Language: ES) — *The rise of digital fiefdoms vs. state constitutions.*
-4. **The Geometry of Exclaves and Spatial Stability** (Published | Language: RU) — *Modeling the endurance of isolated sovereign nodes.*
-5. **Beneficiaries of Chaos** (Published | Language: RU) — *The grey-zone privates and proxy wars of tech cartels.*
-6. **Deep-Sea Sovereignty & The Polar Perimeter** (Forthcoming | Language: EN) — *The battle for the ocean bed, DARPA programs, and Arctic/Antarctic infrastructure.*
-7. **The Mathematical Apparatus of Future Civilizations** (Forthcoming | Language: EN) — *Formalized predictive equations for regional autarkies.*
 
 ---
 

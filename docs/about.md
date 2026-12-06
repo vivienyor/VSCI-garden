@@ -6,13 +6,12 @@ Welcome to the central information node. This section codifies the operational p
 
 ## 🏛️ Executive Profile: Vivien Yor
 
-**Independent Analyst & Strategic Researcher**  
-*Academic Contours:* World Economy (EHEA Specialist), Strategic Advisory to Sovereign Think Tanks, Quantitative Modeling of Technology Market Fragmentation, Geo-Economic & Infrastructure Risk Audit. 
+Vivien Yor is an independent strategic expert, systems analyst, and writer working at the intersection of international political economy, structural forecasting, and political philosophy.
 
 ![Vivien Yor](../assets/vivien-yor.jpg){ width="400" style="border-radius: 4px; border: 1px solid var(--md-typeset-color--light);" }
 
 ### 🔮 Core Theoretical Framework
-Our research focuses on tectonic structural shifts in the global system, specifically examining the deep, non-negotiable nexus between **critical technologies**, **finite physical resources**, and **sovereign geopolitical alliances**.
+Operating outside the consensus frameworks of legacy think tanks, she builds an autonomous conceptual vocabulary and proprietary glossary for the post-Westphalian era—codified in her core frameworks: Transactional Technorealism, Technological Westphalia, Cybernetic Baroque, and the VSCI (Vivien’s Sovereignty Complexity Index).
 
 #### Key Original Concepts
 * **Techno-Realism** — An analytical approach evaluating technological power through the precise lens of classical political realism.
