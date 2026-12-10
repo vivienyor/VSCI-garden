@@ -1,5 +1,5 @@
 
-VSCI Methodology & Quantitative Framework (Core v3.0)
+# VSCI Methodology & Quantitative Framework (Core v3.0)
 
 Vivien’s Sovereignty Complexity Index (VSCI) is an analytical and mathematical system measuring real technological insulation, infrastructure autarky, and decision-making autonomy across five levels of complexity (macro-states, corporations, alliances, individuals, and Human–AI hybrids).
 
@@ -10,7 +10,7 @@ Vivien’s Sovereignty Complexity Index (VSCI) is an analytical and mathematical
 • Author & Lab: Vivien Yor • VSCI Laboratory (ORCID: 0009-0009-7030-8151 • Wikidata: Q142183755)
 
 
-1. Four-Vector Architecture & Weights
+## 1. Four-Vector Architecture & Weights
 
 Every entity is evaluated across four normalized vectors (0.00 to 1.00):
 
@@ -23,7 +23,7 @@ Every entity is evaluated across four normalized vectors (0.00 to 1.00):
 4. Infrastructure (I, weight 30%): Semiconductor fabs, lithography, baseload energy, trunk fiber cables, and orbital communications.
 
 
-2. Mathematical Formulas
+## 2. Mathematical Formulas
 
 Composite Sovereign Capability Score 
 
@@ -34,7 +34,7 @@ Composite Sovereign Capability Score
 </div>
 
 
-3. Operational Classification Tiers
+## 3. Operational Classification Tiers
 
 • 0.85 – 1.00 (Core of Power): Full control over global standards, logical stack, and critical chokepoints (Benchmark: USA — 0.854).
 
@@ -47,7 +47,7 @@ Composite Sovereign Capability Score
 • 0.00 – 0.39 (Protectorate): Core digital identity, cloud compute, and payment rails controlled externally.
 
 
-4. Foundational Tetralogy (Zenodo / CERN Registry)
+## 4. Foundational Tetralogy (Zenodo / CERN Registry)
 
 • Technorealism: Models of Sovereignty in the Age of the Matrix (EN • DOI: 10.5281/zenodo.24249789)
 
