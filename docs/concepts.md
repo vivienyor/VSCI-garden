@@ -1,74 +1,38 @@
-# Core Concepts & VSCI Matrix
 
-The operational core of our analysis relies on the **Vivien Sovereign Cybernetic Index (VSCI)**. It mathematically models the real level of technological insulation and infrastructure autarky of a given sovereign entity.
+VSCI Methodology & Quantitative Framework (Core v3.0)
 
----
+Vivien’s Sovereignty Complexity Index (VSCI) is an analytical and mathematical system measuring real technological insulation, infrastructure autarky, and decision-making autonomy across five levels of complexity (macro-states, corporations, alliances, individuals, and Human–AI hybrids).
+• Official Monograph DOI: 10.5281/zenodo.24992318
+• Glossary v3.0 DOI: 10.5281/zenodo.21836891
+• Author & Lab: Vivien Yor • VSCI Laboratory (ORCID: 0009-0009-7030-8151 • Wikidata: Q142183755)
 
-## Comprehensive Theoretical Framework
+1. Four-Vector Architecture & Weights
 
-The theoretical foundation of the VSCI Index maps directly onto four fundamental monographs that define the dynamic weight coefficients of our quantitative models:
+Every entity is evaluated across four normalized vectors (0.00 to 1.00):
+1. Volatility (V, weight 15%): Financial stability, clearing autonomy, and shock resistance (enters inversely as 1 - V).
+2. Technological Stack (S, weight 30%): Control over operating systems, databases, sovereign AI models, and proprietary code.
+3. Cyber Potential (C, weight 25%): Cryptographic sovereignty, root certificates, active cyber defense, and cognitive perimeter security.
+4. Infrastructure (I, weight 30%): Semiconductor fabs, lithography, baseload energy, trunk fiber cables, and orbital communications.
 
-* **Technorealism & The Collapse of Digital Globalization** `en`  
-  An intellectual framework rejecting the illusion of "virtual abstraction." It evaluates technology through the lens of classical political realism, treating code and silicon as instruments of geomorphological and physical power.
-* **The Cyber‑Westphalian Order (New Westphalia)** `ru`  
-  A validation of the 21st-century digital maxim: *"Whose infrastructure, backend, and hardware — their code."* It charts the irreversible reformatting of global borders around physical server monopolies.
-* **Cybernetic Baroque (Asymmetry & Resilience)** `fr`  
-  A study tracing the transition from flat globalist governance to labyrinthine, hyper-complex systems. It defines the modern network as a neo-baroque theater where information panic is weaponized to protect digital aristocracies.
-* **Sovereignty Quantification** `es`  
-  The mathematical calibration of state resilience, critical information infrastructure (CII) protection, and the construction of active algorithmic perimeters against the expansion of trans-national tech monopolies.
+2. Mathematical Formulas
 
----
+Composite Sovereign Capability Score (\(S_{VSCI}\)):
+\(S_{VSCI}=0.15\cdot (1-V)+0.30\cdot S+0.25\cdot C+0.30\cdot I\)
+Law of Contour Stability (\(\Delta VSCI_{AB}\)):
+\(\Delta VSCI_{AB}=|{}S_{VSCI(A)}-S_{VSCI(B)}|{}\cdot (1-C_{AB})\le 0.25\)
+(Where \(C_{AB} \in [0; 1]\) is the contour compatibility coefficient. When friction exceeds 0.25, interaction shifts into asymmetric dependency).
 
-## Formula & Technical Definition
+3. Operational Classification Tiers
 
-The absolute index score is synthesized as a linear-weighted balance equation, adjusting active infrastructural capabilities against critical dependencies:
+• 0.85 – 1.00 (Core of Power): Full control over global standards, logical stack, and critical chokepoints (Benchmark: USA — 0.854).
+• 0.70 – 0.84 (Sovereign): Autonomous contour capable of surviving external network disconnection (Benchmarks: China — 0.830, Russia — 0.705).
+• 0.55 – 0.69 (Dependent): Strong application or regulatory sectors paired with reliance on external foundational stacks (Benchmark: India — 0.552).
+• 0.40 – 0.54 (Semi-Sovereign): High nominal economic weight without proprietary foundational hardware/software stack (Benchmark: EU — 0.547).
+• 0.00 – 0.39 (Protectorate): Core digital identity, cloud compute, and payment rails controlled externally.
 
-<div style="font-size: 1em; line-height: 1.7; margin: 1.2em 0; padding: 1.2em; background: #f0f4f8; border-radius: 8px; border-left: 4px solid #003366;">
-  <p style="color: #003366; font-weight: bold; font-size: 1.15em; margin: 0 0 0.8em 0; padding-left: 0.25em;">
-    VSCI = w₁·T + w₂·S + w₃·E + w₄·D − R
-  </p>
-  <p style="color: #003366; margin: 0.5em 0 0.25em 0; padding-left: 0.25em;">
-    Where:
-  </p>
-  <span style="color: #003366; display: block; margin: 0.25em 0; padding-left: 0.75em;">
-    • 0 ≤ T, S, E, D, R ≤ 1
-  </span>
-  <span style="color: #003366; display: block; margin: 0.25em 0; padding-left: 0.75em;">
-    • w₁ + w₂ + w₃ + w₄ = 1
-  </span>
-  <span style="color: #003366; display: block; margin: 0.25em 0; padding-left: 0.75em;">
-    • 0 ≤ VSCI ≤ 1
-  </span>
-  <em style="color: #2c5282; font-size: 0.95em; display: block; margin-top: 0.5em; padding-left: 0.75em;">
-    (Values closer to 1.0 indicate higher sovereignty)
-  </em>
-</div>
+4. Foundational Tetralogy (Zenodo / CERN Registry)
 
-
-
----
-
-## Component Matrix Breakdown
-
-| Symbol | Layer & Component | Key Empirical Metrics & Parameters |
-| :---: | :--- | :--- |
-| **T** | 🧠 Silicon Layer | Semiconductor manufacturing, lithography equipment (EUV/DUV), chip design, cleanroom infrastructure, critical materials. |
-| **S** | 💻 Software Stack | Operating systems, audited microkernel deployments, compilers, sovereign LLMs, secure protocols, native algorithms. |
-| **E** | ⚡️ Energy Grid | Power and resource autonomy: electricity generation, transmission networks, primary resource self-sufficiency, energy security. |
-| **D** | 📊 Data & Narrative | Control over data and meaning: physical localization of data center assets, data sovereignty, database cryptography. |
-| **w₁…w₄**| ⚖️ Weight Coefficients | Relative dynamic importance of each layer; determined by expert assessment per scenario. |
-| **R** | 📉 Risk Adjustment | **Subtracted Factor:** Aggregate measure of external liabilities (import reliance, single-point transit risks, sanctions exposure). |
-
-> **The Mechanics of Vector R:** $T, S, E, D$ represent assets and capabilities, while $R$ represents liabilities and vulnerabilities. From what you can do, subtract what you depend on.
-
----
-
-## Index Interpretation & Scale
-
-| VSCI Range | Sovereignty Status | Operational Characteristics |
-| :--- | :--- | :--- |
-| **0.85 – 1.00** | 🟢 Full Sovereignty | Absolute self-sufficiency across all layers; minimal external dependency; total infrastructural control. |
-| **0.70 – 0.84** | 🟡 High Sovereignty | Strong capabilities; isolated bottlenecks; overall resilience maintained; capacity for independent growth. |
-| **0.50 – 0.69** | 🟡 Moderate Sovereignty | Dependence in key domains; partial autonomy; requires deliberate and active structural effort to reduce vulnerabilities. |
-| **0.30 – 0.49** | 🟠 Limited Sovereignty | Significant external dependency; critical vulnerabilities; heavily constrained independent decision-making. |
-| **0.00 – 0.29** | 🔴 Minimal Sovereignty | Critical dependency; complete loss of control over core layers; zero independent technological capacity. |
+• Technorealism: Models of Sovereignty in the Age of the Matrix (EN • DOI: 10.5281/zenodo.24249789)
+• Westphalia in the Age of Algorithms (RU • DOI: 10.5281/zenodo.24390901)
+• The Cyber-Baroque: Interface Facade and Algorithmic System (FR • DOI: 10.5281/zenodo.24918262)
+• Vivien's Sovereignty Complexity Index (VSCI) (EN • DOI: 10.5281/zenodo.24992318)
