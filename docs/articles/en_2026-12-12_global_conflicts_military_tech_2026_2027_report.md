@@ -4,14 +4,6 @@ date: "2026-12-09"
 language: "en"
 keywords: ["macroeconomic instability", "stagflation risks", "fiscal dominance", "geoeconomic fragmentation", "asymmetric export controls", "rare earth elements", "semiconductor industry", "artificial intelligence"]
 ---
----
-title: "Global Flashpoints, Evolution of Military Strategy and Tactics, Emerging Weapons Systems, and Forecast Scenarios for 2027"
-subtitle: "Comprehensive Military-Political and Military-Technical Analytical Report"
-date: "2026-12-12"
-author: "Vivien Yor"
-version: "1.0"
-language: "en"
----
 
 # GLOBAL FLASHPOINTS, EVOLUTION OF MILITARY STRATEGY AND TACTICS, EMERGING WEAPONS SYSTEMS, AND FORECAST SCENARIOS FOR 2027
 
