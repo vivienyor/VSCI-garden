@@ -1,5 +1,5 @@
 ---
-title: "Structural Transformation of the Global Economic Architecture in 2026: Macroeconomic Imbalances, Geoeconomic Fragmentation, and 2027 Forecast Scenarios"
+title: "GLOBAL FLASHPOINTS, EVOLUTION OF MILITARY STRATEGY AND TACTICS, EMERGING WEAPONS SYSTEMS, AND FORECAST SCENARIOS FOR 2027"
 date: "2026-12-09"
 language: "en"
 keywords: ["macroeconomic instability", "stagflation risks", "fiscal dominance", "geoeconomic fragmentation", "asymmetric export controls", "rare earth elements", "semiconductor industry", "artificial intelligence"]
