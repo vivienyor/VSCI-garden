@@ -81,7 +81,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#vsci-laboratory-crag-architecture-of-transactional-technorealism" class="md-skip">
+        <a href="#vsci-garden-operational-analytics-stream" class="md-skip">
           Skip to content
         </a>
       
@@ -445,7 +445,7 @@
 
 
 
-<h1 id="vsci-laboratory-crag-architecture-of-transactional-technorealism">VSCI Laboratory CRAG: Architecture of Transactional Technorealism</h1>
+<h1 id="vsci-garden-operational-analytics-stream">VSCI Garden - Operational Analytics Stream</h1>
 <p>Independent research repository and digital garden by <strong>Vivien Yor</strong> (<em>Independent Strategic Expert • Systems Analyst • Author</em> | ORCID: <a href="https://orcid.org/0009-0009-7030-8151">0009-0009-7030-8151</a>).</p>
 <hr />
 <h2 id="published-analyses-chronological-papers">📝 Published Analyses &amp; Chronological Papers</h2>
@@ -556,7 +556,7 @@ function filterLang(lang, btn) {
         b.style.color = '#757575';
         b.style.fontWeight = '400';
     });
-    btn.style.color = '#000000';
+    btn.style.color = document.body.getAttribute('data-md-color-scheme') === 'slate' ? '#ffffff' : '#000000';
     btn.style.fontWeight = '700';
 
     document.querySelectorAll('.stream-item').forEach(item => {
@@ -574,38 +574,14 @@ document.addEventListener("DOMContentLoaded", loadChronicleAutomatically);
 <hr />
 <h2 id="navigating-the-laboratory">🗺️ Navigating the Laboratory</h2>
 <ul>
-<li><a href="concepts/">📐 Concepts &amp; VSCI Matrix</a> — The structured terminology, mathematical balance equations, and core infrastructural vectors.</li>
-<li><a href="about/">👤 About the Author</a> — Formal academic biography, executive profile and cryptographic keys.</li>
+<li><a href="concepts/">📐 Operational Concepts &amp; Analytical Glossary</a> — Working vocabulary and rapid-audit checklist for VSCI v4.0 circuits (<code>S_T</code>, <code>S_M</code>, <code>S_N</code>, <code>S_I</code>).</li>
+<li><a href="about/">👤 About Vivien Yor &amp; VSCI Garden</a> — Scope of the operational stream, v4.0 releases, and ecosystem links.</li>
 </ul>
 <p style="font-size: 0.85em; font-style: italic; opacity: 0.8; text-align: center; margin-top: 2rem;">
 All formal texts and manuscripts are systematically timestamped and deposited under international DOI registries via Zenodo (CERN) within the repository infrastructure, ensuring absolute copyright sovereignty.
 </p>
 
-<script>
-function filterLang(lang, element) {
-  const isDark = document.body.getAttribute('data-md-color-scheme') === 'slate';
-
-  const buttons = document.querySelectorAll('.language-filter .lang-btn');
-  buttons.forEach(btn => {
-    btn.style.color = '#757575';
-    btn.style.fontWeight = '400';
-  });
-
-  if (element) {
-    element.style.color = isDark ? '#ffffff' : '#000000';
-    element.style.fontWeight = '700';
-  }
-
-  const items = document.querySelectorAll('.stream-item');
-  items.forEach(item => {
-    if (lang === 'all' || item.classList.contains(lang)) {
-      item.style.display = 'list-item';
-    } else {
-      item.style.display = 'none';
-    }
-  });
-}
-</script>
+<p><strong>Release v4.0:</strong> <a href="https://doi.org/10.5281/zenodo.25518446">Working Paper</a> · <a href="https://doi.org/10.6084/m9.figshare.35489518">71 EN Actor Profiles</a> · <a href="https://doi.org/10.5281/zenodo.24552085">Baseline v1.0</a></p>
 
 
 
