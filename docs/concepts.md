@@ -1,58 +1,35 @@
+# Operational Concepts & Analytical Glossary
 
-# VSCI Methodology & Quantitative Framework (Core v3.0)
+Working vocabulary and rapid-audit checklist for situational notes published inside **VSCI Garden** by **Vivien Yor** (`ORCID: 0009-0009-7030-8151`, `CC BY 4.0`). Formal model calibration lives in **VSCI Research**; this page covers the concepts used in fast-turnaround geopolitical, energy, payment, and tech-stack reviews.
 
-Vivien’s Sovereignty Complexity Index (VSCI) is an analytical and mathematical system measuring real technological insulation, infrastructure autarky, and decision-making autonomy across five levels of complexity (macro-states, corporations, alliances, individuals, and Human–AI hybrids).
+## 1. Core Analytical Lenses
 
-• Official Monograph DOI: 10.5281/zenodo.24992318
+- **Transactional Technorealism:** evaluates states, firms, and corridors by physical control over energy, fabrication, compute, and settlement rails rather than diplomatic declarations.
+- **Cyber-Baroque:** tracks managed asymmetry where smooth commercial interfaces sit atop revocable licenses, foreign clouds, and centralized key custody.
+- **Technological Westphalia:** treats global networks as splitting legal and server zones with distinct compliance rules and shutdown risks.
+- **Chokepoint Exposure:** isolates single nodes (lithography, subsea landings, clearing gateways, specialty chemicals) capable of halting downstream capacity.
 
-• Glossary v3.0 DOI: 10.5281/zenodo.21836891
+## 2. Three Perimeter Tests for Rapid Notes
 
-• Author & Lab: Vivien Yor • VSCI Laboratory (ORCID: 0009-0009-7030-8151 • Wikidata: Q142183755)
+1. **Autarky over Integration:** does the contour keep operating when cross-border transit or vendor support stops?
+2. **Verified Code over Trust:** can an external host, licensor, or regulator disable execution or revoke certificates remotely?
+3. **Insulated Cognitive Layer:** does the actor retain domestic engineers and operators able to patch and run the stack locally?
 
+## 3. Reading VSCI v4.0 Circuits in Operational Briefs
 
-## 1. Four-Vector Architecture & Weights
+Situational notes tag shocks against the four positive circuits $(S_T, S_M, S_N, S_I) \in (0, 1]$ and name the active stress regime (`Globalization`, `Fragmentation`, or `Acute Crisis`):
 
-Every entity is evaluated across four normalized vectors (0.00 to 1.00):
+| Circuit | What to check in breaking events | Bottleneck signal |
+| :--- | :--- | :--- |
+| **$S_T$ (Technology)** | OS, AI weights, EDA tools, foundry access, firmware updates | Export controls, license revocation, fab outage |
+| **$S_M$ (Resources)** | Baseload power, grid margin, fuel, water, critical inputs | Rationing, tariff shock, physical blockade |
+| **$S_N$ (Networks)** | Subsea cables, satellite links, DNS, cloud regions, clearing rails | Cable cut, routing isolation, settlement freeze |
+| **$S_I$ (Institutions)** | Fiscal buffer, FX controls, CERT/SOC readiness, legal mandates | Liquidity crunch, ransomware disruption, regulatory split |
 
-1. Volatility (V, weight 15%): Financial stability, clearing autonomy, and shock resistance (enters inversely as 1 - V).
+Any circuit dropping below the vulnerability threshold $\tau = 0.35$ triggers threshold damping under **v4.0** (with synergy parameter $\gamma = 0.15$ and regime penalty $\beta \in \{0.20, 0.80, 1.20\}$).
 
-2. Technological Stack (S, weight 30%): Control over operating systems, databases, sovereign AI models, and proprietary code.
+## 4. Reference Releases (v4.0)
 
-3. Cyber Potential (C, weight 25%): Cryptographic sovereignty, root certificates, active cyber defense, and cognitive perimeter security.
-
-4. Infrastructure (I, weight 30%): Semiconductor fabs, lithography, baseload energy, trunk fiber cables, and orbital communications.
-
-
-## 2. Mathematical Formulas
-
-Composite Sovereign Capability Score 
-
-<div style="padding: 1.2em; background: #f0f4f8; border-left: 4px solid #003366; border-radius: 6px; color: #003366;">
-  <p><strong>S<sub>VSCI</sub> = 0.15 · (1 − V) + 0.30 · S + 0.25 · C + 0.30 · I</strong></p>
-  <p><strong>ΔVSCI<sub>AB</sub> = |S<sub>VSCI(A)</sub> − S<sub>VSCI(B)</sub>| · (1 − C<sub>AB</sub>) ≤ 0.25</strong></p>
-  <p style="font-size: 0.9em; margin-bottom: 0;">Score range: 0.00 to 1.00 (values above 0.70 indicate a sovereign contour).</p>
-</div>
-
-
-## 3. Operational Classification Tiers
-
-• 0.85 – 1.00 (Core of Power): Full control over global standards, logical stack, and critical chokepoints (Benchmark: USA — 0.854).
-
-• 0.70 – 0.84 (Sovereign): Autonomous contour capable of surviving external network disconnection (Benchmarks: China — 0.830, Russia — 0.705).
-
-• 0.55 – 0.69 (Dependent): Strong application or regulatory sectors paired with reliance on external foundational stacks (Benchmark: India — 0.552).
-
-• 0.40 – 0.54 (Semi-Sovereign): High nominal economic weight without proprietary foundational hardware/software stack (Benchmark: EU — 0.547).
-
-• 0.00 – 0.39 (Protectorate): Core digital identity, cloud compute, and payment rails controlled externally.
-
-
-## 4. Foundational Tetralogy (Zenodo / CERN Registry)
-
-• Technorealism: Models of Sovereignty in the Age of the Matrix (EN • DOI: 10.5281/zenodo.24249789)
-
-• Westphalia in the Age of Algorithms (RU • DOI: 10.5281/zenodo.24390901)
-
-• The Cyber-Baroque: Interface Facade and Algorithmic System (FR • DOI: 10.5281/zenodo.24918262)
-
-• Vivien's Sovereignty Complexity Index (VSCI) (EN • DOI: 10.5281/zenodo.24992318)
+- **Working paper (v4.0, Zenodo):** `10.5281/zenodo.25518446`
+- **71 EN actor profiles archive (Figshare):** `10.6084/m9.figshare.35489518`
+- **Baseline specification (v1.0, Zenodo):** `10.5281/zenodo.24552085`
