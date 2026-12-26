@@ -1,5 +1,5 @@
 
-# VSCI Laboratory CRAG: Architecture of Transactional Technorealism
+# VSCI Garden - Operational Analytics Stream
 
 Independent research repository and digital garden by **Vivien Yor** (*Independent Strategic Expert • Systems Analyst • Author* | ORCID: [0009-0009-7030-8151](https://orcid.org/0009-0009-7030-8151)).
 
@@ -134,8 +134,8 @@ document.addEventListener("DOMContentLoaded", loadChronicleAutomatically);
 
 ## 🗺️ Navigating the Laboratory
 
-*   [📐 Concepts & VSCI Matrix](concepts.md) — The structured terminology, mathematical balance equations, and core infrastructural vectors.
-*   [👤 About the Author](about.md) — Formal academic biography, executive profile and cryptographic keys.
+*   [📐 Operational Concepts & Analytical Glossary](concepts.md) — Working vocabulary and rapid-audit checklist for VSCI v4.0 circuits (`S_T`, `S_M`, `S_N`, `S_I`).
+*   [👤 About Vivien Yor & VSCI Garden](about.md) — Scope of the operational stream, v4.0 releases, and ecosystem links.
 
 <p style="font-size: 0.85em; font-style: italic; opacity: 0.8; text-align: center; margin-top: 2rem;">
 All formal texts and manuscripts are systematically timestamped and deposited under international DOI registries via Zenodo (CERN) within the repository infrastructure, ensuring absolute copyright sovereignty.
@@ -166,3 +166,5 @@ function filterLang(lang, element) {
   });
 }
 </script>
+
+**Release v4.0:** [Working Paper](https://doi.org/10.5281/zenodo.25518446) · [71 EN Actor Profiles](https://doi.org/10.6084/m9.figshare.35489518) · [Baseline v1.0](https://doi.org/10.5281/zenodo.24552085)
