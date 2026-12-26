@@ -1,4 +1,3 @@
-
 # VSCI Garden - Operational Analytics Stream
 
 Independent research repository and digital garden by **Vivien Yor** (*Independent Strategic Expert • Systems Analyst • Author* | ORCID: [0009-0009-7030-8151](https://orcid.org/0009-0009-7030-8151)).
@@ -114,7 +113,7 @@ function filterLang(lang, btn) {
         b.style.color = '#757575';
         b.style.fontWeight = '400';
     });
-    btn.style.color = '#000000';
+    btn.style.color = document.body.getAttribute('data-md-color-scheme') === 'slate' ? '#ffffff' : '#000000';
     btn.style.fontWeight = '700';
     
     document.querySelectorAll('.stream-item').forEach(item => {
@@ -141,30 +140,6 @@ document.addEventListener("DOMContentLoaded", loadChronicleAutomatically);
 All formal texts and manuscripts are systematically timestamped and deposited under international DOI registries via Zenodo (CERN) within the repository infrastructure, ensuring absolute copyright sovereignty.
 </p>
 
-<script>
-function filterLang(lang, element) {
-  const isDark = document.body.getAttribute('data-md-color-scheme') === 'slate';
-  
-  const buttons = document.querySelectorAll('.language-filter .lang-btn');
-  buttons.forEach(btn => {
-    btn.style.color = '#757575';
-    btn.style.fontWeight = '400';
-  });
-  
-  if (element) {
-    element.style.color = isDark ? '#ffffff' : '#000000';
-    element.style.fontWeight = '700';
-  }
 
-  const items = document.querySelectorAll('.stream-item');
-  items.forEach(item => {
-    if (lang === 'all' || item.classList.contains(lang)) {
-      item.style.display = 'list-item';
-    } else {
-      item.style.display = 'none';
-    }
-  });
-}
-</script>
 
 **Release v4.0:** [Working Paper](https://doi.org/10.5281/zenodo.25518446) · [71 EN Actor Profiles](https://doi.org/10.6084/m9.figshare.35489518) · [Baseline v1.0](https://doi.org/10.5281/zenodo.24552085)
